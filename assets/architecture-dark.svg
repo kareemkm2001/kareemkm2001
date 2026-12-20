@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Architecture: website posts leads to an API protected by API keys, an origin allow-list and rate limiting; leads are stored in MySQL and worked in a role-based dashboard.">
+<title>Architecture: website posts leads to an API protected by API keys, an origin allow-list and rate limiting; leads are stored in MySQL and worked in a role-based dashboard.</title>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+@keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+@keyframes key{from{fill-opacity:0}to{fill-opacity:1}}
+@keyframes caret{50%{fill-opacity:0}}
+.k{animation:key .01s linear both}
+.caret{animation:caret 1.1s steps(1) infinite}
+.r{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.f{animation:fade 1s ease both}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both;transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.cover,.motion{display:none}}
+</style>
+
+<rect x=".5" y=".5" width="899" height="249" rx="16" fill="#0B0F17" stroke="#242C38"/>
+<g class="f" style="animation-delay:0.5s">
+  <path id="p0" d="M209 96H241" stroke="#4A525C" stroke-width="1.4" stroke-dasharray="3 4" fill="none"/>
+  <path d="M236 91.5L242 96L236 100.5" fill="none" stroke="#4A525C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="mono" x="225" y="86" font-size="9.5" letter-spacing=".5" fill="#8B949E" text-anchor="middle">POST</text>
+  <circle class="motion" r="3.2" fill="#8B5CF6"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite"><mpath href="#p0"/></animateMotion></circle>
+</g>
+<g class="f" style="animation-delay:0.7s">
+  <path id="p1" d="M433 96H465" stroke="#4A525C" stroke-width="1.4" stroke-dasharray="3 4" fill="none"/>
+  <path d="M460 91.5L466 96L460 100.5" fill="none" stroke="#4A525C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="mono" x="449" y="86" font-size="9.5" letter-spacing=".5" fill="#8B949E" text-anchor="middle">WRITE</text>
+  <circle class="motion" r="3.2" fill="#22D3EE"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+</g>
+<g class="f" style="animation-delay:0.8s">
+  <path id="p2" d="M657 96H689" stroke="#4A525C" stroke-width="1.4" stroke-dasharray="3 4" fill="none"/>
+  <path d="M684 91.5L690 96L684 100.5" fill="none" stroke="#4A525C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="mono" x="673" y="86" font-size="9.5" letter-spacing=".5" fill="#8B949E" text-anchor="middle">READ</text>
+  <circle class="motion" r="3.2" fill="#8B5CF6"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+</g>
+<g class="r" style="animation-delay:0.1s">
+  <rect x="24" y="28" width="180" height="136" rx="12" fill="#131A24" stroke="#242C38"/>
+  <g transform="translate(40 44)"><rect x="1" y="3" width="22" height="18" rx="3" fill="none" stroke="#8B5CF6" stroke-width="1.6"/><path d="M1 8h22" stroke="#8B5CF6" stroke-width="1.6"/><circle cx="4.5" cy="5.6" r=".9" fill="#8B5CF6"/><circle cx="7.5" cy="5.6" r=".9" fill="#8B5CF6"/></g>
+  <text class="mono" x="188" y="58" font-size="10.5" fill="#4A525C" text-anchor="end">01</text>
+  <text x="40" y="94" font-size="15" font-weight="700" fill="#E6EDF3">Website</text>
+  <text class="mono" x="40" y="113" font-size="11" fill="#8B5CF6">tech.al-shroq.sa</text>
+  <text x="40" y="135" font-size="11.5" fill="#8B949E">Arabic &amp; English, RTL</text>
+  <text x="40" y="151" font-size="11.5" fill="#8B949E">Framework-free, fast</text>
+</g>
+<g class="r" style="animation-delay:0.2s">
+  <rect x="248" y="28" width="180" height="136" rx="12" fill="#131A24" stroke="#242C38"/>
+  <g transform="translate(264 44)"><path d="M8 6 2.5 12 8 18M16 6l5.5 6-5.5 6M13.5 4l-3 16" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text class="mono" x="412" y="58" font-size="10.5" fill="#4A525C" text-anchor="end">02</text>
+  <text x="264" y="94" font-size="15" font-weight="700" fill="#E6EDF3">Leads API</text>
+  <text class="mono" x="264" y="113" font-size="11" fill="#22D3EE">REST · JSON</text>
+  <text x="264" y="135" font-size="11.5" fill="#8B949E">Per-site API keys</text>
+  <text x="264" y="151" font-size="11.5" fill="#8B949E">Allow-list · rate limit</text>
+</g>
+<g class="r" style="animation-delay:0.3s">
+  <rect x="472" y="28" width="180" height="136" rx="12" fill="#131A24" stroke="#242C38"/>
+  <g transform="translate(488 44)"><ellipse cx="12" cy="5.5" rx="8.5" ry="3" fill="none" stroke="#8B5CF6" stroke-width="1.6"/><path d="M3.5 5.5v13c0 1.7 3.8 3 8.5 3s8.5-1.3 8.5-3v-13M3.5 12c0 1.7 3.8 3 8.5 3s8.5-1.3 8.5-3" fill="none" stroke="#8B5CF6" stroke-width="1.6"/></g>
+  <text class="mono" x="636" y="58" font-size="10.5" fill="#4A525C" text-anchor="end">03</text>
+  <text x="488" y="94" font-size="15" font-weight="700" fill="#E6EDF3">MySQL</text>
+  <text class="mono" x="488" y="113" font-size="11" fill="#8B5CF6">PDO</text>
+  <text x="488" y="135" font-size="11.5" fill="#8B949E">Prepared statements</text>
+  <text x="488" y="151" font-size="11.5" fill="#8B949E">Multi-site schema</text>
+</g>
+<g class="r" style="animation-delay:0.5s">
+  <rect x="696" y="28" width="180" height="136" rx="12" fill="#131A24" stroke="#242C38"/>
+  <g transform="translate(712 44)"><rect x="2" y="2" width="9" height="11" rx="2" fill="none" stroke="#22D3EE" stroke-width="1.6"/><rect x="13" y="2" width="9" height="6" rx="2" fill="none" stroke="#22D3EE" stroke-width="1.6"/><rect x="2" y="15" width="9" height="7" rx="2" fill="none" stroke="#22D3EE" stroke-width="1.6"/><rect x="13" y="10" width="9" height="12" rx="2" fill="none" stroke="#22D3EE" stroke-width="1.6"/></g>
+  <text class="mono" x="860" y="58" font-size="10.5" fill="#4A525C" text-anchor="end">04</text>
+  <text x="712" y="94" font-size="15" font-weight="700" fill="#E6EDF3">Dashboard</text>
+  <text class="mono" x="712" y="113" font-size="11" fill="#22D3EE">PHP · sessions</text>
+  <text x="712" y="135" font-size="11.5" fill="#8B949E">Roles: admin / agent</text>
+  <text x="712" y="151" font-size="11.5" fill="#8B949E">CSV export · email alerts</text>
+</g>
+<text class="mono f" x="24" y="215" font-size="10.5" letter-spacing="1.1" fill="#8B949E">HARDENED BY DEFAULT</text>
+<g class="r" style="animation-delay:0.8s"><rect x="184" y="198" width="59.4" height="26" rx="13" fill="#0F141C" stroke="#1B222D"/>
+  <circle cx="196" cy="211" r="2.6" fill="#3FB950"/>
+  <text x="204" y="215" font-size="11.5" fill="#E6EDF3">bcrypt</text></g>
+<g class="r" style="animation-delay:0.9s"><rect x="250.4" y="198" width="94.4" height="26" rx="13" fill="#0F141C" stroke="#1B222D"/>
+  <circle cx="262.4" cy="211" r="2.6" fill="#3FB950"/>
+  <text x="270.4" y="215" font-size="11.5" fill="#E6EDF3">CSRF tokens</text></g>
+<g class="r" style="animation-delay:0.9s"><rect x="351.8" y="198" width="151.6" height="26" rx="13" fill="#0F141C" stroke="#1B222D"/>
+  <circle cx="363.8" cy="211" r="2.6" fill="#3FB950"/>
+  <text x="371.8" y="215" font-size="11.5" fill="#E6EDF3">Content-Security-Policy</text></g>
+<g class="r" style="animation-delay:1s"><rect x="510.4" y="198" width="112.4" height="26" rx="13" fill="#0F141C" stroke="#1B222D"/>
+  <circle cx="522.4" cy="211" r="2.6" fill="#3FB950"/>
+  <text x="530.4" y="215" font-size="11.5" fill="#E6EDF3">Secure sessions</text></g>
+<g class="r" style="animation-delay:1s"><rect x="629.7" y="198" width="92.2" height="26" rx="13" fill="#0F141C" stroke="#1B222D"/>
+  <circle cx="641.7" cy="211" r="2.6" fill="#3FB950"/>
+  <text x="649.7" y="215" font-size="11.5" fill="#E6EDF3">Rate limiting</text></g>
+<g class="r" style="animation-delay:1.1s"><rect x="729" y="198" width="136.1" height="26" rx="13" fill="#0F141C" stroke="#1B222D"/>
+  <circle cx="741" cy="211" r="2.6" fill="#3FB950"/>
+  <text x="749" y="215" font-size="11.5" fill="#E6EDF3">Prepared statements</text></g>
+
+</svg>
